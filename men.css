@@ -1,0 +1,59 @@
+body {
+      background-color: #f8f9fa;
+    }
+    .card-title {
+      font-weight: bold;
+    }
+    .card-text {
+      font-size: 0.9rem;
+    }
+    .rating {
+      color: #ffc107;
+    }
+.navbar-nav .nav-link {
+      color: white;
+      font-weight: bold;
+    }
+    .navbar-nav .nav-link:hover {
+      color: #ffc107;
+    }
+    .navbar-brand {
+      color: white;
+      font-weight: bold;
+    }
+    .navbar-brand:hover {
+      color: #ffc107;
+    }
+    .form-control {
+      border-radius: 0.25rem;
+    }
+    .btn-outline-light {
+      color: white;
+      border-color: white;
+    }
+    .btn-outline-light:hover {
+      background-color: white;
+      color: black;
+    }
+    .card-title {
+      font-weight: bold;
+    }
+    .card-text {
+      font-size: 0.9rem;
+    }
+    .rating {
+      color: #ffc107;
+    }
+    .price {
+      font-size: 1.1rem;
+      font-weight: bold;
+    }
+    .btn-cart {
+      background-color: #343a40;
+      color: white;
+    }
+    .btn-cart:hover {
+      background-color: #495057;
+      color: white;
+    }
+    

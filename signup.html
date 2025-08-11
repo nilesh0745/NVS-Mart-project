@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sign Up</title>
+  <!-- Font Awesome for eye icon -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="./signup.css">
+</head>
+<body>
+  <div class="container">
+    <form class="signup-form" onsubmit="return validateForm()">
+      <h2>Create Account</h2>
+
+      <label for="username">Username</label>
+      <input type="text" id="username" name="username" required />
+
+      <label for="mobile">Mobile Number</label>
+      <input type="tel" id="mobile" name="mobile" pattern="[0-9]{10}" required />
+
+      <label for="email">Email ID</label>
+      <input type="email" id="email" name="email" required />
+
+      <label for="password">Password</label>
+      <div class="password-field">
+        <input type="password" id="password" name="password" required />
+        <i class="fa-solid fa-eye toggle-password" onclick="togglePassword('password', this)"></i>
+      </div>
+
+      <label for="confirm-password">Confirm Password</label>
+      <div class="password-field">
+        <input type="password" id="confirm-password" name="confirm-password" required />
+        <i class="fa-solid fa-eye toggle-password" onclick="togglePassword('confirm-password', this)"></i>
+      </div>
+
+      <button type="submit">Sign Up</button>
+      <button type="button" class="cancel" onclick="closeForm()">Close</button>
+    </form>
+  </div>
+  
+  <img src="./all image/samsung.webp">
+
+  <script src="./signuo.js">
+    
+  </script>
+</body>
+</html>

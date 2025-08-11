@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact Us - E-Shop</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <style>
+    body {
+      padding-top: 70px;
+    }
+    .contact-info h5 {
+      margin-top: 20px;
+    }
+    .contact-info p {
+      margin-bottom: 10px;
+    }
+    .form-control::placeholder {
+      color: #6c757d;
+    }
+  </style>
+</head>
+<body>
+
+   <!-- Navbar Start -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow">
+    <div class="container-fluid">
+      <a class="navbar-brand" style="font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; color: rgb(250, 233, 5);">NVS Mart</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" 
+              aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <!-- Navigation Links -->
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="./index.html">HOME</a>
+             
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./pro.html">SHOP</a>
+             
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./about.html">ABOUT US</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./contact.html">CONTACT</a>
+          </li>
+        </ul>
+        <!-- Search Form -->
+        <form class="d-flex me-3" role="search">
+          <input class="form-control me-3" style="width:500px ;" type="search" placeholder="Search for Products, Brands and more" aria-label="Search">
+          <button class="btn btn-outline-light" type="submit">SEARCH</button>
+        </form>
+        <!-- Shopping Cart Icon -->
+        <a href="./cart.html" class="btn position-relative me-3">
+          <i class="bi bi-cart" style="font-size: 1.5rem; color: white;"></i>
+          <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+            3
+            <span class="visually-hidden">items in cart</span>
+          </span>
+        </a>
+          <!-- User Account Dropdown -->
+        <div class="dropdown">
+          <button  class="btn btn-outline-light dropdown-toggle" type="button" id="userMenu" data-bs-toggle="dropdown" aria-expanded="false">
+            ACCOUNT
+          </button>
+          <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="userMenu">
+            <li><a class="dropdown-item text-warning" href="./login.html">LOG IN</a></li>
+            <li><a class="dropdown-item text-warning" href="./signup.html">SIGN UP</a></li>
+            <li><a class="dropdown-item text-warning" href="./myprofile.html">MY PROFILE</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </nav>
+  <!-- Navbar End -->
+
+  <!-- Contact Section Start -->
+  <div class="container mt-5">
+    <div class="row">
+      <!-- Contact Information -->
+      <div class="col-md-6 contact-info">
+        <h2>Contact Information</h2>
+        <h5>Address:</h5>
+        <p>226016, E-Shop Street,<br>Lucknow, Uttar Pradesh, India</p>
+        <h5>Phone:</h5>
+        <p>+91-9580796323</p>
+        <h5>Email:</h5>
+        <p>nvsmart@eshop.com</p>
+        <h5>Business Hours:</h5>
+        <p>Monday - Friday: 9 AM to 6 PM<br>Saturday: 10 AM to 4 PM<br>Sunday: Closed</p>
+      </div>
+      <!-- Contact Form -->
+      <div class="col-md-6">
+        <h2>Send Us a Message</h2>
+        <form>
+          <div class="mb-3">
+            <label for="name" class="form-label">Name<span class="text-danger">*</span></label>
+            <input type="text" class="form-control" id="name" placeholder="Your name" required>
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label">Email<span class="text-danger">*</span></label>
+            <input type="email" class="form-control" id="email" placeholder="your@example.com" required>
+          </div>
+          <div class="mb-3">
+            <label for="subject" class="form-label">Subject<span class="text-danger">*</span></label>
+            <input type="text" class="form-control" id="subject" placeholder="Subject" required>
+          </div>
+          <div class="mb-3">
+            <label for="message" class="form-label">Message<span class="text-danger">*</span></label>
+            <textarea class="form-control" id="message" rows="5" placeholder="Your message here..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+    </div>
+    <!-- Google Map -->
+    <div class="row mt-5">
+      <div class="col-12">
+        <h2>Our Location</h2>
+        <div class="ratio ratio-16x9">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!..." 
+                  width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Footer -->
+<footer class="bg-dark text-white pt-5 pb-4">
+  <div class="container text-md-left">
+    <div class="row text-md-left">
+      <!-- Contact Info -->
+      <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
+        <h5 class="text-uppercase mb-4 font-weight-bold text-warning">NVS Mart</h5>
+        <p>
+          226016,Faizabad road, Indiranagar<br>
+          Lucknow, Uttar Pradesh, India<br>
+          Phone: +91 958079623<br>
+          Email: nvsmart@company.com
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
+        <h5 class="text-uppercase mb-4 font-weight-bold text-warning">Quick Links</h5>
+        <p><a href="#" class="text-white" style="text-decoration: none;">Home</a></p>
+        <p><a href="#" class="text-white" style="text-decoration: none;">Product</a></p>
+        <p><a href="#" class="text-white" style="text-decoration: none;">About Us</a></p>
+        <p><a href="#" class="text-white" style="text-decoration: none;">Contact</a></p>
+      </div>
+
+      <!-- Social Media -->
+      <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
+        <h5 class="text-uppercase mb-4 font-weight-bold text-warning">Follow Us</h5>
+        <a href="#" class="text-white me-4">
+          <i class="fab fa-facebook-f">Facebook</i>
+        </a>
+        <a href="#" class="text-white me-4">
+          <i class="fab fa-twitter">twitter</i>
+        </a>
+        <a href="#" class="text-white me-4">
+          <i class="fab fa-instagram">instagram</i>
+        </a>
+        <a href="#" class="text-white me-4">
+          <i class="fab fa-linkedin-in">linkedin</i>
+        </a>
+      </div>
+      
+  
+
+
+
+      <!-- Newsletter -->
+      <div class="col-md-4 col-lg-4 col-xl-4 mx-auto mt-3">
+        <h5 class="text-uppercase mb-4 font-weight-bold text-warning">Newsletter</h5>
+        <form>
+          <div class="input-group">
+            <input type="email" class="form-control" placeholder="Your email address" required>
+            <button class="btn btn-warning" type="submit">Subscribe</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <hr class="mb-4">
+
+    <!-- Footer Bottom -->
+    <div class="row align-items-center">
+      <div class="col-md-7 col-lg-8">
+        <p class="text-white">
+          © <span id="currentYear"></span> NVS Mart. All rights reserved.
+        </p>
+      </div>
+      <div class="col-md-5 col-lg-4">
+        <p class="text-white text-end">
+          Designed by <a href="#" class="text-warning" style="text-decoration: none;">Nilesh Rajak</a>
+        </p>
+      </div>
+    </div>
+  </div>
+</footer>
+  <!-- Contact Section End -->
+
+  <!-- Bootstrap JS Bundle with Popper -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
